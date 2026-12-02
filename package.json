@@ -40,7 +40,7 @@
     "fontkit": "3.0.0",
     "playwright": "1.65.1",
     "sharp": "0.35.5",
-    "typescript": "^5.7.3",
+    "typescript": "^6.0.0",
     "wrangler": "4.168.0"
   },
   "description": "Please Touch: Matt Riley’s interactive collection of small useful things."
